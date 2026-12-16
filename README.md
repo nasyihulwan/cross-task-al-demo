@@ -6,7 +6,9 @@ Repositori ini berisi bukti pengerjaan dan demo penelitian IJCCS #125036 (Cross-
 
 - `video/`: tiga video demo (tabel di bawah).
 - `data_kecil/`: catatan peneliti yang tampil di video naratif, dan nilai yang digambar di animasi hasil eksperimen.
-- `model/`: hash SHA-256 dua bobot detektor yang dipakai di video; bobotnya sendiri tidak diunggah.
+- `model/`: bobot kedua model (baseline dan f_det^(1)) beserta hash SHA-256-nya.
+
+Catatan keamanan: berkas `.pt` PyTorch adalah format pickle yang dapat menjalankan kode saat dimuat; cocokkan `sha256sum` dengan hash di `model/HASH_MODEL.md` sebelum memuatnya.
 
 ## Video
 
