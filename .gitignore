@@ -1,0 +1,17 @@
+*.pt
+*.onnx
+*.engine
+*.bag
+*.mcap
+*.db3
+*.ipynb
+.env
+*.key
+*.jpg
+*.png
+*.jsonl
+__pycache__/
+work/
+still/
+PUSH_COMMANDS.md
+TAUTAN_UNTUK_DOKUMEN.md
